@@ -1,0 +1,8 @@
+jupyterlab
+tensorflow
+torch
+torchvision
+ultralytics
+scikit-learn
+matplotlib
+pillow
